@@ -35,9 +35,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 25,
-  "active_cna_count": 381,
-  "percentile": 93.7,
+  "rank": 24,
+  "active_cna_count": 382,
+  "percentile": 94.0,
   "cna_scoring": [
     {
       "total_cves": 31,
@@ -60,6 +60,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-123789",
+      "assigningCna": "Checkmk",
+      "datePublished": "2026-11-25",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-121375",
       "assigningCna": "Checkmk",
@@ -140,19 +153,6 @@
     },
     {
       "cveId": "CVE-2026-110470",
-      "assigningCna": "Checkmk",
-      "datePublished": "2026-11-25",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-123789",
       "assigningCna": "Checkmk",
       "datePublished": "2026-11-25",
       "totalCveScore": 90,

@@ -57,6 +57,34 @@
       "analysis_days": 61
     },
     {
+      "cna_name": "VulDB",
+      "total_improvement": 133.33333333333334,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 0.0,
+          "last_period": 100.0,
+          "improvement": 100.0
+        },
+        "patch_information": {
+          "first_period": 0.0,
+          "last_period": 33.333333333333336,
+          "improvement": 33.333333333333336
+        }
+      },
+      "total_cves_analyzed": 12603,
+      "analysis_days": 574
+    },
+    {
       "cna_name": "glibc",
       "total_improvement": 130.6818181818182,
       "category_improvements": {
@@ -83,34 +111,6 @@
       },
       "total_cves_analyzed": 36,
       "analysis_days": 25
-    },
-    {
-      "cna_name": "VulDB",
-      "total_improvement": 130.2439024390244,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 0.0,
-          "last_period": 100.0,
-          "improvement": 100.0
-        },
-        "patch_information": {
-          "first_period": 0.0,
-          "last_period": 30.24390243902439,
-          "improvement": 30.24390243902439
-        }
-      },
-      "total_cves_analyzed": 12528,
-      "analysis_days": 573
     },
     {
       "cna_name": "CIRCL",
@@ -281,7 +281,7 @@
       "analysis_days": 91
     }
   ],
-  "generated_at": "2026-11-28T10:53:19.123000",
+  "generated_at": "2026-11-29T11:02:31.880394",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
