@@ -5,64 +5,18 @@
   "count": 50,
   "items": [
     {
-      "shortName": "Canva",
-      "detailFile": "Canva__CNA-2026-0019.json",
-      "organizationName": "Canva",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source",
-        "Researcher"
-      ],
-      "rank": 24,
-      "active_cna_count": 382,
-      "percentile": 94.0,
-      "total_cves": 16,
-      "recent_cves": 16,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 90.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 100.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Canva products, including open-source software published and maintained by Canva, as well as vulnerabilities in third-party software discovered by Canva that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://trust.canva.com/"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0019",
-      "country": "Australia",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.canva.com/security/vulnerability-disclosure/"
-        }
-      ]
-    },
-    {
-      "shortName": "AlgoSec",
-      "detailFile": "AlgoSec__CNA-2023-0060.json",
-      "organizationName": "AlgoSec",
+      "shortName": "Altera",
+      "detailFile": "Altera__CNA-2025-0058.json",
+      "organizationName": "Altera",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
       ],
       "rank": 24,
-      "active_cna_count": 382,
-      "percentile": 94.0,
-      "total_cves": 1,
-      "recent_cves": 1,
+      "active_cna_count": 379,
+      "percentile": 93.9,
+      "total_cves": 8,
+      "recent_cves": 8,
       "is_active": true,
       "scores": {
         "overall_average_score": 90.0,
@@ -77,38 +31,38 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "AlgoSec products only.",
+      "scope": "Altera products only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.algosec.com/resources/guide/algosec-security-center/#:~:text=05-,Security%20advisories,-List%20of%20CVEs"
+          "url": "https://www.altera.com/security/psirt"
         }
       ],
-      "officialCnaID": "CNA-2023-0060",
-      "country": "Israel",
+      "officialCnaID": "CNA-2025-0058",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.algosec.com/resources/guide/algosec-security-center/#:~:text=Frequently%20asked%20questions-,Overview,-At%20AlgoSec%2C%20we"
+          "url": "https://www.altera.com/security/psirt"
         }
       ]
     },
     {
-      "shortName": "Echo",
-      "detailFile": "Echo__CNA-2025-0047.json",
-      "organizationName": "Echo Software Ltd.",
+      "shortName": "postiz",
+      "detailFile": "postiz__CNA-2026-0055.json",
+      "organizationName": "Postiz",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor",
         "Open Source",
-        "Researcher"
+        "Hosted Service"
       ],
       "rank": 24,
-      "active_cna_count": 382,
-      "percentile": 94.0,
-      "total_cves": 2,
-      "recent_cves": 2,
+      "active_cna_count": 379,
+      "percentile": 93.9,
+      "total_cves": 17,
+      "recent_cves": 17,
       "is_active": true,
       "scores": {
         "overall_average_score": 90.0,
@@ -123,20 +77,64 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities in Echo products, as well as vulnerabilities discovered by or reported to Echo that are not in another CNA’s scope.",
+      "scope": "Postiz products and projects only including: the core repository for postiz-app (github.com/gitroomhq/postiz-app); all gitroomhq repositories that are official components, tooling, or integrations of Postiz; official Postiz container images published under gitroomhq on GHCR; official Postiz CLI tools and NPM packages (NPM org: @postiz); Postiz-Cloud related infrastructure and services. (API, Frontend, Configurations etc.); and plugins for Postiz maintained within the gitroomhq organization.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.echohq.com/vulnerability-disclosure"
+          "url": "https://postiz.gadvisory.org/advisories"
         }
       ],
-      "officialCnaID": "CNA-2025-0047",
-      "country": "Israel",
+      "officialCnaID": "CNA-2026-0055",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Disclosure Policy",
+          "language": "",
+          "url": "https://github.com/gitroomhq/postiz-app/blob/main/SECURITY.md"
+        }
+      ]
+    },
+    {
+      "shortName": "fortinet",
+      "detailFile": "fortinet__CNA-2016-0010.json",
+      "organizationName": "Fortinet, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 24,
+      "active_cna_count": 379,
+      "percentile": 93.9,
+      "total_cves": 145,
+      "recent_cves": 145,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 90.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 100.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Fortinet issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.fortiguard.com/psirt"
+        }
+      ],
+      "officialCnaID": "CNA-2016-0010",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.echohq.com/vulnerability-disclosure"
+          "url": "https://www.fortiguard.com/psirt_policy"
         }
       ]
     },
@@ -149,16 +147,16 @@
         "CERT"
       ],
       "rank": 54,
-      "active_cna_count": 382,
-      "percentile": 86.1,
-      "total_cves": 146,
-      "recent_cves": 146,
+      "active_cna_count": 379,
+      "percentile": 86.0,
+      "total_cves": 147,
+      "recent_cves": 147,
       "is_active": true,
       "scores": {
-        "overall_average_score": 89.79,
+        "overall_average_score": 89.8,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 97.95,
+        "software_identification": 97.96,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
       },
@@ -194,8 +192,8 @@
         "Researcher"
       ],
       "rank": 55,
-      "active_cna_count": 382,
-      "percentile": 85.9,
+      "active_cna_count": 379,
+      "percentile": 85.8,
       "total_cves": 78,
       "recent_cves": 78,
       "is_active": true,
@@ -237,17 +235,17 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 56,
-      "active_cna_count": 382,
-      "percentile": 85.6,
-      "total_cves": 70,
-      "recent_cves": 70,
+      "rank": 55,
+      "active_cna_count": 379,
+      "percentile": 85.8,
+      "total_cves": 78,
+      "recent_cves": 78,
       "is_active": true,
       "scores": {
-        "overall_average_score": 89.71,
+        "overall_average_score": 89.74,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 97.14,
+        "software_identification": 97.44,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
       },
@@ -282,8 +280,8 @@
         "Vendor"
       ],
       "rank": 57,
-      "active_cna_count": 382,
-      "percentile": 85.3,
+      "active_cna_count": 379,
+      "percentile": 85.2,
       "total_cves": 80,
       "recent_cves": 80,
       "is_active": true,
@@ -327,10 +325,10 @@
         "Open Source"
       ],
       "rank": 58,
-      "active_cna_count": 382,
-      "percentile": 85.1,
-      "total_cves": 288,
-      "recent_cves": 288,
+      "active_cna_count": 379,
+      "percentile": 85.0,
+      "total_cves": 289,
+      "recent_cves": 289,
       "is_active": true,
       "scores": {
         "overall_average_score": 89.53,
@@ -338,7 +336,7 @@
         "root_cause_analysis": 100.0,
         "software_identification": 0.0,
         "severity_and_impact": 99.65,
-        "patchinfo": 95.83
+        "patchinfo": 95.85
       },
       "trend": {
         "direction": "steady",
@@ -371,19 +369,19 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 59,
-      "active_cna_count": 382,
-      "percentile": 84.8,
-      "total_cves": 1299,
-      "recent_cves": 1299,
+      "rank": 58,
+      "active_cna_count": 379,
+      "percentile": 85.0,
+      "total_cves": 1316,
+      "recent_cves": 1316,
       "is_active": true,
       "scores": {
-        "overall_average_score": 89.52,
+        "overall_average_score": 89.53,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 98.85,
-        "software_identification": 97.54,
-        "severity_and_impact": 99.23,
-        "patchinfo": 0.54
+        "root_cause_analysis": 98.86,
+        "software_identification": 97.57,
+        "severity_and_impact": 99.24,
+        "patchinfo": 0.53
       },
       "trend": {
         "direction": "steady",
@@ -416,8 +414,8 @@
         "Vendor"
       ],
       "rank": 60,
-      "active_cna_count": 382,
-      "percentile": 84.6,
+      "active_cna_count": 379,
+      "percentile": 84.4,
       "total_cves": 18,
       "recent_cves": 18,
       "is_active": true,
@@ -460,8 +458,8 @@
         "Open Source"
       ],
       "rank": 61,
-      "active_cna_count": 382,
-      "percentile": 84.3,
+      "active_cna_count": 379,
+      "percentile": 84.2,
       "total_cves": 72,
       "recent_cves": 72,
       "is_active": true,
@@ -504,8 +502,8 @@
         "Vendor"
       ],
       "rank": 62,
-      "active_cna_count": 382,
-      "percentile": 84.0,
+      "active_cna_count": 379,
+      "percentile": 83.9,
       "total_cves": 50,
       "recent_cves": 50,
       "is_active": true,
@@ -549,18 +547,18 @@
         "Hosted Service"
       ],
       "rank": 63,
-      "active_cna_count": 382,
-      "percentile": 83.8,
-      "total_cves": 107,
-      "recent_cves": 107,
+      "active_cna_count": 379,
+      "percentile": 83.6,
+      "total_cves": 106,
+      "recent_cves": 106,
       "is_active": true,
       "scores": {
-        "overall_average_score": 89.07,
+        "overall_average_score": 89.06,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
         "software_identification": 0.0,
         "severity_and_impact": 100.0,
-        "patchinfo": 90.65
+        "patchinfo": 90.57
       },
       "trend": {
         "direction": "steady",
@@ -593,8 +591,8 @@
         "Open Source"
       ],
       "rank": 64,
-      "active_cna_count": 382,
-      "percentile": 83.5,
+      "active_cna_count": 379,
+      "percentile": 83.4,
       "total_cves": 21,
       "recent_cves": 21,
       "is_active": true,
@@ -637,8 +635,8 @@
         "Vendor"
       ],
       "rank": 64,
-      "active_cna_count": 382,
-      "percentile": 83.5,
+      "active_cna_count": 379,
+      "percentile": 83.4,
       "total_cves": 21,
       "recent_cves": 21,
       "is_active": true,
@@ -682,8 +680,8 @@
         "Open Source"
       ],
       "rank": 66,
-      "active_cna_count": 382,
-      "percentile": 83.0,
+      "active_cna_count": 379,
+      "percentile": 82.8,
       "total_cves": 10,
       "recent_cves": 10,
       "is_active": true,
@@ -728,18 +726,18 @@
         "Researcher"
       ],
       "rank": 67,
-      "active_cna_count": 382,
-      "percentile": 82.7,
-      "total_cves": 133,
-      "recent_cves": 133,
+      "active_cna_count": 379,
+      "percentile": 82.6,
+      "total_cves": 136,
+      "recent_cves": 136,
       "is_active": true,
       "scores": {
-        "overall_average_score": 88.95,
+        "overall_average_score": 88.97,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 96.99,
-        "software_identification": 51.13,
+        "root_cause_analysis": 97.06,
+        "software_identification": 52.21,
         "severity_and_impact": 100.0,
-        "patchinfo": 42.86
+        "patchinfo": 41.91
       },
       "trend": {
         "direction": "steady",
@@ -772,8 +770,8 @@
         "CERT"
       ],
       "rank": 68,
-      "active_cna_count": 382,
-      "percentile": 82.5,
+      "active_cna_count": 379,
+      "percentile": 82.3,
       "total_cves": 28,
       "recent_cves": 28,
       "is_active": true,
@@ -817,8 +815,8 @@
         "Open Source"
       ],
       "rank": 69,
-      "active_cna_count": 382,
-      "percentile": 82.2,
+      "active_cna_count": 379,
+      "percentile": 82.1,
       "total_cves": 9,
       "recent_cves": 9,
       "is_active": true,
@@ -863,8 +861,8 @@
         "Open Source"
       ],
       "rank": 70,
-      "active_cna_count": 382,
-      "percentile": 81.9,
+      "active_cna_count": 379,
+      "percentile": 81.8,
       "total_cves": 46,
       "recent_cves": 46,
       "is_active": true,
@@ -922,8 +920,8 @@
         "Researcher"
       ],
       "rank": 71,
-      "active_cna_count": 382,
-      "percentile": 81.7,
+      "active_cna_count": 379,
+      "percentile": 81.5,
       "total_cves": 6,
       "recent_cves": 6,
       "is_active": true,
@@ -967,8 +965,8 @@
         "Open Source"
       ],
       "rank": 72,
-      "active_cna_count": 382,
-      "percentile": 81.4,
+      "active_cna_count": 379,
+      "percentile": 81.3,
       "total_cves": 51,
       "recent_cves": 51,
       "is_active": true,
@@ -1004,6 +1002,104 @@
       ]
     },
     {
+      "shortName": "DSF",
+      "detailFile": "DSF__CNA-2025-0057.json",
+      "organizationName": "Django Software Foundation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 73,
+      "active_cna_count": 379,
+      "percentile": 81.0,
+      "total_cves": 31,
+      "recent_cves": 31,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 86.77,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 67.74
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Only supported and end-of-life Django versions available at <a href='https://www.djangoproject.com/download/' target='_blank'>https://www.djangoproject.com/download/</a> and projects listed at <a href='https://github.com/django' target='_blank'>https://github.com/django</a> (such as Django, channels, and daphne), excluding distributions maintained by third-party redistributors.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://docs.djangoproject.com/en/stable/releases/security/"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0057",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.djangoproject.com/foundation/cve-numbering-authority/"
+        }
+      ]
+    },
+    {
+      "shortName": "CERT-PL",
+      "detailFile": "CERT-PL__CNA-2023-0046.json",
+      "organizationName": "CERT.PL",
+      "cnaType": "CERT",
+      "cnaTypes": [
+        "CERT"
+      ],
+      "rank": 74,
+      "active_cna_count": 379,
+      "percentile": 80.7,
+      "total_cves": 268,
+      "recent_cves": 268,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 86.72,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 52.24,
+        "severity_and_impact": 100.0,
+        "patchinfo": 14.93
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in software discovered by CERT.PL, and vulnerabilities reported to CERT.PL for coordinated disclosure, which are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories (Polish)",
+          "url": "https://cert.pl/cve/"
+        },
+        {
+          "label": "Advisories (English)",
+          "url": "https://cert.pl/en/cve/"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0046",
+      "country": "Poland",
+      "disclosurePolicy": [
+        {
+          "label": "Policy (Polish)",
+          "language": "Polish",
+          "url": "https://cert.pl/cvd/"
+        },
+        {
+          "label": "Policy (English)",
+          "language": "English",
+          "url": "https://cert.pl/en/cvd/"
+        }
+      ]
+    },
+    {
       "shortName": "POSIT",
       "detailFile": "POSIT__CNA-2026-0078.json",
       "organizationName": "Posit, PBC",
@@ -1013,9 +1109,9 @@
         "Open Source",
         "Hosted Service"
       ],
-      "rank": 73,
-      "active_cna_count": 382,
-      "percentile": 81.2,
+      "rank": 75,
+      "active_cna_count": 379,
+      "percentile": 80.5,
       "total_cves": 3,
       "recent_cves": 3,
       "is_active": true,
@@ -1050,59 +1146,6 @@
       ]
     },
     {
-      "shortName": "CERT-PL",
-      "detailFile": "CERT-PL__CNA-2023-0046.json",
-      "organizationName": "CERT.PL",
-      "cnaType": "CERT",
-      "cnaTypes": [
-        "CERT"
-      ],
-      "rank": 74,
-      "active_cna_count": 382,
-      "percentile": 80.9,
-      "total_cves": 278,
-      "recent_cves": 278,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 86.47,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 50.36,
-        "severity_and_impact": 100.0,
-        "patchinfo": 14.39
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in software discovered by CERT.PL, and vulnerabilities reported to CERT.PL for coordinated disclosure, which are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories (Polish)",
-          "url": "https://cert.pl/cve/"
-        },
-        {
-          "label": "Advisories (English)",
-          "url": "https://cert.pl/en/cve/"
-        }
-      ],
-      "officialCnaID": "CNA-2023-0046",
-      "country": "Poland",
-      "disclosurePolicy": [
-        {
-          "label": "Policy (Polish)",
-          "language": "Polish",
-          "url": "https://cert.pl/cvd/"
-        },
-        {
-          "label": "Policy (English)",
-          "language": "English",
-          "url": "https://cert.pl/en/cvd/"
-        }
-      ]
-    },
-    {
       "shortName": "WSO2",
       "detailFile": "WSO2__CNA-2023-0076.json",
       "organizationName": "WSO2 LLC",
@@ -1112,9 +1155,9 @@
         "Open Source",
         "Hosted Service"
       ],
-      "rank": 75,
-      "active_cna_count": 382,
-      "percentile": 80.6,
+      "rank": 76,
+      "active_cna_count": 379,
+      "percentile": 80.2,
       "total_cves": 48,
       "recent_cves": 48,
       "is_active": true,
@@ -1157,9 +1200,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 76,
-      "active_cna_count": 382,
-      "percentile": 80.4,
+      "rank": 77,
+      "active_cna_count": 379,
+      "percentile": 79.9,
       "total_cves": 11,
       "recent_cves": 11,
       "is_active": true,
@@ -1194,46 +1237,53 @@
       ]
     },
     {
-      "shortName": "ASUS",
-      "detailFile": "ASUS__CNA-2024-0064.json",
-      "organizationName": "ASUSTeK Computer Incorporation",
-      "cnaType": "Vendor",
+      "shortName": "PingIdentity",
+      "detailFile": "PingIdentity__CNA-2021-0042.json",
+      "organizationName": "Ping Identity Corporation",
+      "cnaType": "Hosted Service",
       "cnaTypes": [
-        "Vendor"
+        "Hosted Service",
+        "Researcher",
+        "Bug Bounty Provider"
       ],
-      "rank": 77,
-      "active_cna_count": 382,
-      "percentile": 80.1,
-      "total_cves": 98,
-      "recent_cves": 98,
+      "rank": 78,
+      "active_cna_count": 379,
+      "percentile": 79.7,
+      "total_cves": 8,
+      "recent_cves": 8,
       "is_active": true,
       "scores": {
-        "overall_average_score": 86.33,
+        "overall_average_score": 86.25,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 63.27,
+        "software_identification": 25.0,
         "severity_and_impact": 100.0,
-        "patchinfo": 0.0
+        "patchinfo": 37.5
       },
       "trend": {
         "direction": "steady",
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "ASUS issues only.",
+      "scope": "All Ping Identity and ForgeRock products (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Ping Identity or ForgeRock that are not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.asus.com/content/asus-product-security-advisory/"
+          "url": "https://docs.pingidentity.com/pingam/latest/release-notes/security-advisories.html"
         }
       ],
-      "officialCnaID": "CNA-2024-0064",
-      "country": "Taiwan",
+      "officialCnaID": "CNA-2021-0042",
+      "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.asus.com/security-advisory/#vdp"
+          "url": "https://www.pingidentity.com/en/company/security-at-ping-identity.html"
+        },
+        {
+          "label": "Ping Identity PGP Keys",
+          "language": "",
+          "url": "https://www.pingidentity.com/.well-known/security.txt"
         }
       ]
     },
@@ -1246,19 +1296,19 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 78,
-      "active_cna_count": 382,
-      "percentile": 79.8,
-      "total_cves": 48,
-      "recent_cves": 48,
+      "rank": 79,
+      "active_cna_count": 379,
+      "percentile": 79.4,
+      "total_cves": 49,
+      "recent_cves": 49,
       "is_active": true,
       "scores": {
-        "overall_average_score": 86.15,
+        "overall_average_score": 86.22,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 97.92,
-        "software_identification": 33.33,
+        "root_cause_analysis": 97.96,
+        "software_identification": 34.69,
         "severity_and_impact": 100.0,
-        "patchinfo": 31.25
+        "patchinfo": 30.61
       },
       "trend": {
         "direction": "steady",
@@ -1294,6 +1344,50 @@
       ]
     },
     {
+      "shortName": "TYPO3",
+      "detailFile": "TYPO3__CNA-2025-0034.json",
+      "organizationName": "TYPO3 Association",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source"
+      ],
+      "rank": 80,
+      "active_cna_count": 379,
+      "percentile": 79.2,
+      "total_cves": 100,
+      "recent_cves": 100,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 86.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 30.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 30.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in TYPO3 open-source products only, including TYPO3 CMS core and 3rd party extensions for TYPO3, unless covered by the scope of another CNA.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.typo3.org/"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0034",
+      "country": "Switzerland",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://typo3.org/community/teams/security/security-in-typo3"
+        }
+      ]
+    },
+    {
       "shortName": "Canon_EMEA",
       "detailFile": "Canon_EMEA__CNA-2023-0061.json",
       "organizationName": "Canon EMEA",
@@ -1301,9 +1395,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 79,
-      "active_cna_count": 382,
-      "percentile": 79.6,
+      "rank": 80,
+      "active_cna_count": 379,
+      "percentile": 79.2,
       "total_cves": 5,
       "recent_cves": 5,
       "is_active": true,
@@ -1347,9 +1441,9 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 79,
-      "active_cna_count": 382,
-      "percentile": 79.6,
+      "rank": 80,
+      "active_cna_count": 379,
+      "percentile": 79.2,
       "total_cves": 5,
       "recent_cves": 5,
       "is_active": true,
@@ -1384,95 +1478,6 @@
       ]
     },
     {
-      "shortName": "TYPO3",
-      "detailFile": "TYPO3__CNA-2025-0034.json",
-      "organizationName": "TYPO3 Association",
-      "cnaType": "Open Source",
-      "cnaTypes": [
-        "Open Source"
-      ],
-      "rank": 79,
-      "active_cna_count": 382,
-      "percentile": 79.6,
-      "total_cves": 100,
-      "recent_cves": 100,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 86.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 30.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 30.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in TYPO3 open-source products only, including TYPO3 CMS core and 3rd party extensions for TYPO3, unless covered by the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://advisories.typo3.org/"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0034",
-      "country": "Switzerland",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://typo3.org/community/teams/security/security-in-typo3"
-        }
-      ]
-    },
-    {
-      "shortName": "DSF",
-      "detailFile": "DSF__CNA-2025-0057.json",
-      "organizationName": "Django Software Foundation",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 82,
-      "active_cna_count": 382,
-      "percentile": 78.8,
-      "total_cves": 24,
-      "recent_cves": 24,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.83,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 58.33
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Only supported and end-of-life Django versions available at <a href='https://www.djangoproject.com/download/' target='_blank'>https://www.djangoproject.com/download/</a> and projects listed at <a href='https://github.com/django' target='_blank'>https://github.com/django</a> (such as Django, channels, and daphne), excluding distributions maintained by third-party redistributors.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://docs.djangoproject.com/en/stable/releases/security/"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0057",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.djangoproject.com/foundation/cve-numbering-authority/"
-        }
-      ]
-    },
-    {
       "shortName": "jci",
       "detailFile": "jci__CNA-2019-0001.json",
       "organizationName": "Johnson Controls",
@@ -1481,8 +1486,8 @@
         "Vendor"
       ],
       "rank": 83,
-      "active_cna_count": 382,
-      "percentile": 78.5,
+      "active_cna_count": 379,
+      "percentile": 78.4,
       "total_cves": 43,
       "recent_cves": 43,
       "is_active": true,
@@ -1517,232 +1522,47 @@
       ]
     },
     {
-      "shortName": "Pentraze",
-      "detailFile": "Pentraze__CNA-2024-0002.json",
-      "organizationName": "Pentraze Cybersecurity",
-      "cnaType": "Researcher",
-      "cnaTypes": [
-        "Researcher"
-      ],
-      "rank": 84,
-      "active_cna_count": 382,
-      "percentile": 78.3,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 50.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in third-party software discovered by Pentraze Cybersecurity that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://pentraze.com/vulnerability-reports/"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0002",
-      "country": "Dominican Republic",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://pentraze.com/vulnerability-disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "HeroDevs",
-      "detailFile": "HeroDevs__CNA-2024-0041.json",
-      "organizationName": "HeroDevs",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source",
-        "Researcher"
-      ],
-      "rank": 84,
-      "active_cna_count": 382,
-      "percentile": 78.3,
-      "total_cves": 21,
-      "recent_cves": 21,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 95.24,
-        "patchinfo": 57.14
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "End of life open source projects supported by HeroDevs if hosted on <a href='https://HeroDevs.com' target='_blank'>HeroDevs.com</a>, or issues in open source projects discovered by or reported to HeroDevs, unless covered by the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://docs.herodevs.com/advisories"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0041",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://docs.herodevs.com/policies/security-disclosure"
-        }
-      ]
-    },
-    {
-      "shortName": "PingIdentity",
-      "detailFile": "PingIdentity__CNA-2021-0042.json",
-      "organizationName": "Ping Identity Corporation",
-      "cnaType": "Hosted Service",
-      "cnaTypes": [
-        "Hosted Service",
-        "Researcher",
-        "Bug Bounty Provider"
-      ],
-      "rank": 84,
-      "active_cna_count": 382,
-      "percentile": 78.3,
-      "total_cves": 6,
-      "recent_cves": 6,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 33.33,
-        "severity_and_impact": 100.0,
-        "patchinfo": 16.67
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Ping Identity and ForgeRock products (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Ping Identity or ForgeRock that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://docs.pingidentity.com/pingam/latest/release-notes/security-advisories.html"
-        }
-      ],
-      "officialCnaID": "CNA-2021-0042",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.pingidentity.com/en/company/security-at-ping-identity.html"
-        },
-        {
-          "label": "Ping Identity PGP Keys",
-          "language": "",
-          "url": "https://www.pingidentity.com/.well-known/security.txt"
-        }
-      ]
-    },
-    {
-      "shortName": "php",
-      "detailFile": "php__CNA-2018-0014.json",
-      "organizationName": "PHP Group",
+      "shortName": "PSF",
+      "detailFile": "PSF__CNA-2023-0053.json",
+      "organizationName": "Python Software Foundation",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor",
         "Open Source"
       ],
       "rank": 84,
-      "active_cna_count": 382,
-      "percentile": 78.3,
-      "total_cves": 34,
-      "recent_cves": 34,
+      "active_cna_count": 379,
+      "percentile": 78.1,
+      "total_cves": 33,
+      "recent_cves": 33,
       "is_active": true,
       "scores": {
-        "overall_average_score": 85.0,
+        "overall_average_score": 85.15,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 50.0,
+        "root_cause_analysis": 69.7,
+        "software_identification": 0.0,
         "severity_and_impact": 100.0,
-        "patchinfo": 0.0
+        "patchinfo": 96.97
       },
       "trend": {
         "direction": "steady",
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities in PHP code (code in <a href='https://github.com/php/php-src' target='_blank'>https://github.com/php/php-src</a>) only.",
+      "scope": "Only supported and end-of-life Python versions available at <a href='https://python.org/downloads' target='_blank'>https://python.org/downloads</a> and pip versions available at <a href='https://pypi.org/project/pip' target='_blank'>https://pypi.org/project/pip</a>, Pallets projects available at <a href='https://github.com/pallets' target='_blank'>https://github.com/pallets</a> (such as Flask, Jinja, Click, MarkupSafe, Werkzeug, and ItsDangerous), and excluding distributions of Python, pip, and Pallets projects maintained by third-party redistributors.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.php.net/ChangeLog-8.php"
+          "url": "https://mail.python.org/archives/list/security-announce@python.org/latest"
         }
       ],
-      "officialCnaID": "CNA-2018-0014",
+      "officialCnaID": "CNA-2023-0053",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://wiki.php.net/security"
-        }
-      ]
-    },
-    {
-      "shortName": "Sophos",
-      "detailFile": "Sophos__CNA-2021-0003.json",
-      "organizationName": "Sophos Limited",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 84,
-      "active_cna_count": 382,
-      "percentile": 78.3,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 50.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Sophos issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://community.sophos.com/b/security-blog/"
-        }
-      ],
-      "officialCnaID": "CNA-2021-0003",
-      "country": "UK",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://sophos.com/security/"
+          "url": "https://www.python.org/cve-numbering-authority/"
         }
       ]
     },
@@ -1754,9 +1574,9 @@
       "cnaTypes": [
         "Researcher"
       ],
-      "rank": 84,
-      "active_cna_count": 382,
-      "percentile": 78.3,
+      "rank": 85,
+      "active_cna_count": 379,
+      "percentile": 77.8,
       "total_cves": 2,
       "recent_cves": 2,
       "is_active": true,
@@ -1791,6 +1611,237 @@
       ]
     },
     {
+      "shortName": "Pentraze",
+      "detailFile": "Pentraze__CNA-2024-0002.json",
+      "organizationName": "Pentraze Cybersecurity",
+      "cnaType": "Researcher",
+      "cnaTypes": [
+        "Researcher"
+      ],
+      "rank": 85,
+      "active_cna_count": 379,
+      "percentile": 77.8,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 50.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in third-party software discovered by Pentraze Cybersecurity that are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://pentraze.com/vulnerability-reports/"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0002",
+      "country": "Dominican Republic",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://pentraze.com/vulnerability-disclosure-policy/"
+        }
+      ]
+    },
+    {
+      "shortName": "WrenSecurity",
+      "detailFile": "WrenSecurity__CNA-2023-0067.json",
+      "organizationName": "Wren Security",
+      "cnaType": "Open Source",
+      "cnaTypes": [
+        "Open Source"
+      ],
+      "rank": 85,
+      "active_cna_count": 379,
+      "percentile": 77.8,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 50.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Wren Security maintained software.",
+      "advisories": [
+        {
+          "label": "Wren:IDM Advisories",
+          "url": "https://github.com/WrenSecurity/wrenidm/security"
+        },
+        {
+          "label": "Wren:AM Advisories",
+          "url": "https://github.com/WrenSecurity/wrenam/security"
+        },
+        {
+          "label": "Wren:DS Advisories",
+          "url": "https://github.com/WrenSecurity/wrends/security"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0067",
+      "country": "Czech Republic",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://wrensecurity.org/community/disclosure.html"
+        }
+      ]
+    },
+    {
+      "shortName": "Sophos",
+      "detailFile": "Sophos__CNA-2021-0003.json",
+      "organizationName": "Sophos Limited",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 85,
+      "active_cna_count": 379,
+      "percentile": 77.8,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 50.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Sophos issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://community.sophos.com/b/security-blog/"
+        }
+      ],
+      "officialCnaID": "CNA-2021-0003",
+      "country": "UK",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://sophos.com/security/"
+        }
+      ]
+    },
+    {
+      "shortName": "php",
+      "detailFile": "php__CNA-2018-0014.json",
+      "organizationName": "PHP Group",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 85,
+      "active_cna_count": 379,
+      "percentile": 77.8,
+      "total_cves": 34,
+      "recent_cves": 34,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 50.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in PHP code (code in <a href='https://github.com/php/php-src' target='_blank'>https://github.com/php/php-src</a>) only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.php.net/ChangeLog-8.php"
+        }
+      ],
+      "officialCnaID": "CNA-2018-0014",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://wiki.php.net/security"
+        }
+      ]
+    },
+    {
+      "shortName": "HeroDevs",
+      "detailFile": "HeroDevs__CNA-2024-0041.json",
+      "organizationName": "HeroDevs",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source",
+        "Researcher"
+      ],
+      "rank": 85,
+      "active_cna_count": 379,
+      "percentile": 77.8,
+      "total_cves": 21,
+      "recent_cves": 21,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 95.24,
+        "patchinfo": 57.14
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "End of life open source projects supported by HeroDevs if hosted on <a href='https://HeroDevs.com' target='_blank'>HeroDevs.com</a>, or issues in open source projects discovered by or reported to HeroDevs, unless covered by the scope of another CNA.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://docs.herodevs.com/advisories"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0041",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://docs.herodevs.com/policies/security-disclosure"
+        }
+      ]
+    },
+    {
       "shortName": "GitLab",
       "detailFile": "GitLab__CNA-2020-0018.json",
       "organizationName": "GitLab Inc.",
@@ -1799,9 +1850,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 90,
-      "active_cna_count": 382,
-      "percentile": 76.7,
+      "rank": 91,
+      "active_cna_count": 379,
+      "percentile": 76.3,
       "total_cves": 382,
       "recent_cves": 382,
       "is_active": true,
@@ -1836,51 +1887,6 @@
       ]
     },
     {
-      "shortName": "PSF",
-      "detailFile": "PSF__CNA-2023-0053.json",
-      "organizationName": "Python Software Foundation",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 91,
-      "active_cna_count": 382,
-      "percentile": 76.4,
-      "total_cves": 34,
-      "recent_cves": 34,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 84.85,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 67.65,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 97.06
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Only supported and end-of-life Python versions available at <a href='https://python.org/downloads' target='_blank'>https://python.org/downloads</a> and pip versions available at <a href='https://pypi.org/project/pip' target='_blank'>https://pypi.org/project/pip</a>, Pallets projects available at <a href='https://github.com/pallets' target='_blank'>https://github.com/pallets</a> (such as Flask, Jinja, Click, MarkupSafe, Werkzeug, and ItsDangerous), and excluding distributions of Python, pip, and Pallets projects maintained by third-party redistributors.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://mail.python.org/archives/list/security-announce@python.org/latest"
-        }
-      ],
-      "officialCnaID": "CNA-2023-0053",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.python.org/cve-numbering-authority/"
-        }
-      ]
-    },
-    {
       "shortName": "F5",
       "detailFile": "F5__CNA-2016-0009.json",
       "organizationName": "F5, Inc.",
@@ -1890,8 +1896,8 @@
         "Open Source"
       ],
       "rank": 92,
-      "active_cna_count": 382,
-      "percentile": 76.2,
+      "active_cna_count": 379,
+      "percentile": 76.0,
       "total_cves": 57,
       "recent_cves": 57,
       "is_active": true,
@@ -1935,8 +1941,8 @@
         "Researcher"
       ],
       "rank": 93,
-      "active_cna_count": 382,
-      "percentile": 75.9,
+      "active_cna_count": 379,
+      "percentile": 75.7,
       "total_cves": 11,
       "recent_cves": 11,
       "is_active": true,
@@ -1971,50 +1977,6 @@
       ]
     },
     {
-      "shortName": "hp",
-      "detailFile": "hp__CNA-2009-0003.json",
-      "organizationName": "HP Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 94,
-      "active_cna_count": 382,
-      "percentile": 75.7,
-      "total_cves": 35,
-      "recent_cves": 35,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 84.43,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 48.57,
-        "severity_and_impact": 97.14,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Issues with any HP-branded product, including computing software and hardware, imaging and printing, as well as HyperX, Teradici, Poly, and Plantronics branded devices.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://support.hp.com/us-en/security-bulletins"
-        }
-      ],
-      "officialCnaID": "CNA-2009-0003",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://support.hp.com/us-en/document/ish_12775610-12775642-16"
-        }
-      ]
-    },
-    {
       "shortName": "seal",
       "detailFile": "seal__CNA-2024-0060.json",
       "organizationName": "Seal Security",
@@ -2023,9 +1985,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 95,
-      "active_cna_count": 382,
-      "percentile": 75.4,
+      "rank": 94,
+      "active_cna_count": 379,
+      "percentile": 75.5,
       "total_cves": 7,
       "recent_cves": 7,
       "is_active": true,
@@ -2060,6 +2022,50 @@
       ]
     },
     {
+      "shortName": "hp",
+      "detailFile": "hp__CNA-2009-0003.json",
+      "organizationName": "HP Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 95,
+      "active_cna_count": 379,
+      "percentile": 75.2,
+      "total_cves": 34,
+      "recent_cves": 34,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 84.26,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 47.06,
+        "severity_and_impact": 97.06,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Issues with any HP-branded product, including computing software and hardware, imaging and printing, as well as HyperX, Teradici, Poly, and Plantronics branded devices.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.hp.com/us-en/security-bulletins"
+        }
+      ],
+      "officialCnaID": "CNA-2009-0003",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://support.hp.com/us-en/document/ish_12775610-12775642-16"
+        }
+      ]
+    },
+    {
       "shortName": "Nozomi",
       "detailFile": "Nozomi__CNA-2020-0029.json",
       "organizationName": "Nozomi Networks Inc.",
@@ -2069,8 +2075,8 @@
         "Researcher"
       ],
       "rank": 96,
-      "active_cna_count": 382,
-      "percentile": 75.1,
+      "active_cna_count": 379,
+      "percentile": 74.9,
       "total_cves": 38,
       "recent_cves": 38,
       "is_active": true,
@@ -2113,8 +2119,8 @@
         "Vendor"
       ],
       "rank": 97,
-      "active_cna_count": 382,
-      "percentile": 74.9,
+      "active_cna_count": 379,
+      "percentile": 74.7,
       "total_cves": 39,
       "recent_cves": 39,
       "is_active": true,
@@ -2157,8 +2163,8 @@
         "Researcher"
       ],
       "rank": 98,
-      "active_cna_count": 382,
-      "percentile": 74.6,
+      "active_cna_count": 379,
+      "percentile": 74.4,
       "total_cves": 3,
       "recent_cves": 3,
       "is_active": true,
@@ -2193,6 +2199,50 @@
       ]
     },
     {
+      "shortName": "forcepoint",
+      "detailFile": "forcepoint__CNA-2017-0033.json",
+      "organizationName": "Forcepoint",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 98,
+      "active_cna_count": 379,
+      "percentile": 74.4,
+      "total_cves": 3,
+      "recent_cves": 3,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 83.33,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 33.33,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Forcepoint products only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.forcepoint.com/s/knowledge-base#t=All&sort=relevancy&f:@sfrecordtypename=[Security%20Advisory]"
+        }
+      ],
+      "officialCnaID": "CNA-2017-0033",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.forcepoint.com/company/innovation/product-security-report-issue"
+        }
+      ]
+    },
+    {
       "shortName": "Danfoss",
       "detailFile": "Danfoss__CNA-2025-0010.json",
       "organizationName": "Danfoss",
@@ -2201,8 +2251,8 @@
         "Vendor"
       ],
       "rank": 98,
-      "active_cna_count": 382,
-      "percentile": 74.6,
+      "active_cna_count": 379,
+      "percentile": 74.4,
       "total_cves": 3,
       "recent_cves": 3,
       "is_active": true,
@@ -2233,50 +2283,6 @@
           "label": "Policy",
           "language": "",
           "url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "PRJBLK",
-      "detailFile": "PRJBLK__CNA-2026-0008.json",
-      "organizationName": "Project Black",
-      "cnaType": "Researcher",
-      "cnaTypes": [
-        "Researcher"
-      ],
-      "rank": 98,
-      "active_cna_count": 382,
-      "percentile": 74.6,
-      "total_cves": 6,
-      "recent_cves": 6,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 83.33,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 33.33
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities discovered by Project Black that are not within another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://projectblack.io/blog/tag/advisory/"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0008",
-      "country": "Australia",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://projectblack.io/blog/vulnerability-disclosure-policy/"
         }
       ]
     }
