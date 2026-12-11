@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "lenovo",
-    "total_cves": 59,
-    "total_cves_scored": 59,
+    "total_cves": 53,
+    "total_cves_scored": 53,
     "organizationName": "Lenovo Group Ltd.",
     "scope": "Lenovo general-purpose computers, software for general-purpose operating systems, mobile devices, enterprise storage, and networking products only.",
     "advisories": [
@@ -33,31 +33,83 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 61,
-  "active_cna_count": 387,
-  "percentile": 84.5,
+  "rank": 68,
+  "active_cna_count": 389,
+  "percentile": 82.8,
   "cna_scoring": [
     {
-      "total_cves": 59,
-      "total_cves_scored": 59,
-      "recent_cves_count": 59,
-      "overall_average_score": 89.24,
+      "total_cves": 53,
+      "total_cves_scored": 53,
+      "recent_cves_count": 53,
+      "overall_average_score": 88.96,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 13.73,
-      "average_software_identification": 8.81,
+      "average_root_cause_analysis": 13.58,
+      "average_software_identification": 8.68,
       "average_severity_context": 15.0,
-      "average_patchinfo": 1.69,
+      "average_patchinfo": 1.7,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 91.53,
-      "percent_software_identification": 88.14,
+      "percent_root_cause_analysis": 90.57,
+      "percent_software_identification": 86.79,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 16.95,
+      "percent_patchinfo": 16.98,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-133403",
+      "assigningCna": "lenovo",
+      "datePublished": "2026-12-10",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-119238",
+      "assigningCna": "lenovo",
+      "datePublished": "2026-11-11",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-6387",
+      "assigningCna": "lenovo",
+      "datePublished": "2026-08-13",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-6511",
+      "assigningCna": "lenovo",
+      "datePublished": "2026-07-16",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-63423",
       "assigningCna": "lenovo",
@@ -241,74 +293,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-119238",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-11-11",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-6090",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-06-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-6387",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-08-13",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-6511",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-07-16",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-93832",
       "assigningCna": "lenovo",
       "datePublished": "2026-10-01",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-133403",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-12-10",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -553,19 +540,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-8637",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-06-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-141603",
       "assigningCna": "lenovo",
       "datePublished": "2026-12-10",
@@ -615,19 +589,6 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-9045",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-06-10",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
       }
     },
     {
@@ -777,45 +738,6 @@
       "cveId": "CVE-2026-132640",
       "assigningCna": "lenovo",
       "datePublished": "2026-12-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-7516",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-06-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-10237",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-06-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2025-10238",
-      "assigningCna": "lenovo",
-      "datePublished": "2026-06-10",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

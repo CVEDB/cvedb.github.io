@@ -57,34 +57,6 @@
       "analysis_days": 63
     },
     {
-      "cna_name": "mitre",
-      "total_improvement": 141.7204301075269,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 70.96774193548386,
-          "last_period": 100.0,
-          "improvement": 29.032258064516142
-        },
-        "severity_and_impact": {
-          "first_period": 41.93548387096774,
-          "last_period": 100.0,
-          "improvement": 58.06451612903226
-        },
-        "software_identification": {
-          "first_period": 38.70967741935484,
-          "last_period": 66.66666666666667,
-          "improvement": 27.95698924731183
-        },
-        "patch_information": {
-          "first_period": 0.0,
-          "last_period": 26.666666666666668,
-          "improvement": 26.666666666666668
-        }
-      },
-      "total_cves_analyzed": 7472,
-      "analysis_days": 547
-    },
-    {
       "cna_name": "glibc",
       "total_improvement": 135.57692307692307,
       "category_improvements": {
@@ -111,6 +83,34 @@
       },
       "total_cves_analyzed": 40,
       "analysis_days": 26
+    },
+    {
+      "cna_name": "mitre",
+      "total_improvement": 129.63709677419357,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 70.96774193548386,
+          "last_period": 100.0,
+          "improvement": 29.032258064516142
+        },
+        "severity_and_impact": {
+          "first_period": 41.93548387096774,
+          "last_period": 100.0,
+          "improvement": 58.06451612903226
+        },
+        "software_identification": {
+          "first_period": 38.70967741935484,
+          "last_period": 62.5,
+          "improvement": 23.79032258064516
+        },
+        "patch_information": {
+          "first_period": 0.0,
+          "last_period": 18.75,
+          "improvement": 18.75
+        }
+      },
+      "total_cves_analyzed": 7475,
+      "analysis_days": 548
     },
     {
       "cna_name": "VulDB",
@@ -281,7 +281,7 @@
       "analysis_days": 95
     }
   ],
-  "generated_at": "2026-12-10T17:18:34.527786",
+  "generated_at": "2026-12-11T18:43:14.345622",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
