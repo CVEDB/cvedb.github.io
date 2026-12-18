@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "PingIdentity",
-    "total_cves": 7,
-    "total_cves_scored": 7,
+    "total_cves": 8,
+    "total_cves_scored": 8,
     "organizationName": "Ping Identity Corporation",
     "scope": "All Ping Identity and ForgeRock products (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Ping Identity or ForgeRock that are not in another CNA’s scope.",
     "advisories": [
@@ -44,25 +44,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 83,
-  "active_cna_count": 393,
-  "percentile": 79.1,
+  "rank": 88,
+  "active_cna_count": 395,
+  "percentile": 78.0,
   "cna_scoring": [
     {
-      "total_cves": 7,
-      "total_cves_scored": 7,
-      "recent_cves_count": 7,
-      "overall_average_score": 85.71,
+      "total_cves": 8,
+      "total_cves_scored": 8,
+      "recent_cves_count": 8,
+      "overall_average_score": 85.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
-      "average_software_identification": 1.43,
+      "average_software_identification": 1.25,
       "average_severity_context": 15.0,
-      "average_patchinfo": 4.29,
+      "average_patchinfo": 3.75,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
-      "percent_software_identification": 14.29,
+      "percent_software_identification": 12.5,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 42.86,
+      "percent_patchinfo": 37.5,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -70,29 +70,16 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-21391",
+      "cveId": "CVE-2026-80326",
       "assigningCna": "PingIdentity",
-      "datePublished": "2026-09-14",
-      "totalCveScore": 80,
+      "datePublished": "2026-12-02",
+      "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-80322",
-      "assigningCna": "PingIdentity",
-      "datePublished": "2026-11-17",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
+        "patchinfo": 10
       }
     },
     {
@@ -122,16 +109,42 @@
       }
     },
     {
-      "cveId": "CVE-2026-80326",
+      "cveId": "CVE-2026-80322",
       "assigningCna": "PingIdentity",
-      "datePublished": "2026-12-02",
-      "totalCveScore": 90,
+      "datePublished": "2026-11-17",
+      "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
-        "patchinfo": 10
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-133146",
+      "assigningCna": "PingIdentity",
+      "datePublished": "2026-12-17",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-21391",
+      "assigningCna": "PingIdentity",
+      "datePublished": "2026-09-14",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
       }
     },
     {

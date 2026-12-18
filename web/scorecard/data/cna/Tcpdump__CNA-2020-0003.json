@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "Tcpdump",
-    "total_cves": 7,
-    "total_cves_scored": 7,
+    "total_cves": 8,
+    "total_cves_scored": 8,
     "organizationName": "Tcpdump Group",
     "scope": "Tcpdump and libpcap only. Vulnerabilities in other software will be considered on a case-by-case basis only, if the software is closely related to packet capture and analysis, and is not in the scope of another CNA.",
     "advisories": [
@@ -35,13 +35,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 24,
-  "active_cna_count": 393,
-  "percentile": 94.1,
+  "active_cna_count": 395,
+  "percentile": 94.2,
   "cna_scoring": [
     {
-      "total_cves": 7,
-      "total_cves_scored": 7,
-      "recent_cves_count": 7,
+      "total_cves": 8,
+      "total_cves_scored": 8,
+      "recent_cves_count": 8,
       "overall_average_score": 90.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -60,9 +60,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-31911",
+      "cveId": "CVE-2026-74910",
       "assigningCna": "Tcpdump",
-      "datePublished": "2026-09-05",
+      "datePublished": "2026-12-17",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -73,20 +73,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-31912",
-      "assigningCna": "Tcpdump",
-      "datePublished": "2026-09-05",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-6244",
+      "cveId": "CVE-2026-0799",
       "assigningCna": "Tcpdump",
       "datePublished": "2026-09-05",
       "totalCveScore": 90,
@@ -100,6 +87,19 @@
     },
     {
       "cveId": "CVE-2026-6554",
+      "assigningCna": "Tcpdump",
+      "datePublished": "2026-09-05",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-6244",
       "assigningCna": "Tcpdump",
       "datePublished": "2026-09-05",
       "totalCveScore": 90,
@@ -138,7 +138,20 @@
       }
     },
     {
-      "cveId": "CVE-2026-0799",
+      "cveId": "CVE-2026-31912",
+      "assigningCna": "Tcpdump",
+      "datePublished": "2026-09-05",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-31911",
       "assigningCna": "Tcpdump",
       "datePublished": "2026-09-05",
       "totalCveScore": 90,

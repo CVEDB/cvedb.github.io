@@ -86,12 +86,12 @@
     },
     {
       "cna_name": "VulDB",
-      "total_improvement": 126.5463568689375,
+      "total_improvement": 126.95013529184385,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 100.0,
-          "last_period": 99.70674486803517,
-          "improvement": -0.2932551319648269
+          "last_period": 99.74874371859298,
+          "improvement": -0.2512562814070236
         },
         "severity_and_impact": {
           "first_period": 100.0,
@@ -105,12 +105,12 @@
         },
         "patch_information": {
           "first_period": 4.615384615384616,
-          "last_period": 36.070381231671554,
-          "improvement": 31.454996616286937
+          "last_period": 36.4321608040201,
+          "improvement": 31.816776188635483
         }
       },
-      "total_cves_analyzed": 13393,
-      "analysis_days": 592
+      "total_cves_analyzed": 13453,
+      "analysis_days": 593
     },
     {
       "cna_name": "DSF",
@@ -169,34 +169,6 @@
       "analysis_days": 164
     },
     {
-      "cna_name": "ibm",
-      "total_improvement": 114.67032967032966,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 99.28571428571428,
-          "improvement": -0.7142857142857224
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 69.23076923076923,
-          "last_period": 100.0,
-          "improvement": 30.769230769230774
-        },
-        "patch_information": {
-          "first_period": 15.384615384615385,
-          "last_period": 100.0,
-          "improvement": 84.61538461538461
-        }
-      },
-      "total_cves_analyzed": 2258,
-      "analysis_days": 204
-    },
-    {
       "cna_name": "hackerone",
       "total_improvement": 114.28571428571428,
       "category_improvements": {
@@ -221,8 +193,36 @@
           "improvement": 0.0
         }
       },
-      "total_cves_analyzed": 415,
-      "analysis_days": 96
+      "total_cves_analyzed": 423,
+      "analysis_days": 97
+    },
+    {
+      "cna_name": "ibm",
+      "total_improvement": 114.11879259980526,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 98.73417721518987,
+          "improvement": -1.2658227848101262
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 69.23076923076923,
+          "last_period": 100.0,
+          "improvement": 30.769230769230774
+        },
+        "patch_information": {
+          "first_period": 15.384615384615385,
+          "last_period": 100.0,
+          "improvement": 84.61538461538461
+        }
+      },
+      "total_cves_analyzed": 2363,
+      "analysis_days": 205
     },
     {
       "cna_name": "Sonatype",
@@ -249,8 +249,8 @@
           "improvement": 37.5
         }
       },
-      "total_cves_analyzed": 61,
-      "analysis_days": 20
+      "total_cves_analyzed": 62,
+      "analysis_days": 21
     },
     {
       "cna_name": "CIRCL",
@@ -281,7 +281,7 @@
       "analysis_days": 70
     }
   ],
-  "generated_at": "2026-12-17T08:54:18.807428",
+  "generated_at": "2026-12-18T08:48:45.127817",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
