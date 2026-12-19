@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "ENISA",
-    "total_cves": 113,
-    "total_cves_scored": 113,
+    "total_cves": 117,
+    "total_cves_scored": 117,
     "organizationName": "EU Agency for Cybersecurity (ENISA)",
     "scope": "<strong>Top-Level Root Hierarchy:</strong> Roots, CNA-LRs, and CNAs onboarded by or assigned to the ENISA TL-Root hierarchy, including European, cross-sector, and other participants assigned through CVE Program processes.<br/><br/><strong>CNA-LR Scope:</strong> Vulnerabilities in information technology (IT) products discovered by European Union (EU) Computer Security Incident Response Teams (CSIRTs) or reported to ENISA or to EU CSIRTs for coordinated disclosure, unless covered by another CNA.",
     "advisories": [
@@ -41,25 +41,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 127,
+  "rank": 128,
   "active_cna_count": 395,
-  "percentile": 68.1,
+  "percentile": 67.8,
   "cna_scoring": [
     {
-      "total_cves": 113,
-      "total_cves_scored": 113,
-      "recent_cves_count": 113,
-      "overall_average_score": 81.06,
+      "total_cves": 117,
+      "total_cves_scored": 117,
+      "recent_cves_count": 117,
+      "overall_average_score": 80.98,
       "average_foundational_completeness": 50.0,
-      "average_root_cause_analysis": 14.87,
-      "average_software_identification": 0.88,
-      "average_severity_context": 14.6,
-      "average_patchinfo": 0.71,
+      "average_root_cause_analysis": 14.74,
+      "average_software_identification": 0.85,
+      "average_severity_context": 14.62,
+      "average_patchinfo": 0.77,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 99.12,
-      "percent_software_identification": 8.85,
-      "percent_severity_and_impact": 97.35,
-      "percent_patchinfo": 7.08,
+      "percent_root_cause_analysis": 98.29,
+      "percent_software_identification": 8.55,
+      "percent_severity_and_impact": 97.44,
+      "percent_patchinfo": 7.69,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -83,71 +83,6 @@
       "cveId": "CVE-2026-147166",
       "assigningCna": "ENISA",
       "datePublished": "2026-12-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-89309",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-10-13",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89310",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-10-14",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89308",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-09-15",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89307",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-09-15",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-11946",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-07-02",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -298,6 +233,71 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89309",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-10-13",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89310",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-10-14",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89308",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-09-15",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89307",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-09-15",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-11946",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-07-02",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
       }
     },
     {
@@ -795,6 +795,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-149359",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-149353",
       "assigningCna": "ENISA",
       "datePublished": "2026-12-15",
@@ -837,6 +850,19 @@
       "cveId": "CVE-2026-59103",
       "assigningCna": "ENISA",
       "datePublished": "2026-11-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-59108",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-18",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -941,6 +967,32 @@
       "cveId": "CVE-2026-128979",
       "assigningCna": "ENISA",
       "datePublished": "2026-11-23",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-128971",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-18",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-128977",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-18",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
