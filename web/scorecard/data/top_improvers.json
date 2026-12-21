@@ -85,34 +85,6 @@
       "analysis_days": 64
     },
     {
-      "cna_name": "VulDB",
-      "total_improvement": 127.53393665158372,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 99.75490196078431,
-          "improvement": -0.24509803921569073
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 4.615384615384616,
-          "last_period": 100.0,
-          "improvement": 95.38461538461539
-        },
-        "patch_information": {
-          "first_period": 4.615384615384616,
-          "last_period": 37.00980392156863,
-          "improvement": 32.39441930618402
-        }
-      },
-      "total_cves_analyzed": 13493,
-      "analysis_days": 594
-    },
-    {
       "cna_name": "DSF",
       "total_improvement": 124.7276688453159,
       "category_improvements": {
@@ -167,6 +139,34 @@
       },
       "total_cves_analyzed": 128,
       "analysis_days": 77
+    },
+    {
+      "cna_name": "VulDB",
+      "total_improvement": 122.68412438625204,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 99.76359338061465,
+          "improvement": -0.2364066193853489
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 4.615384615384616,
+          "last_period": 100.0,
+          "improvement": 95.38461538461539
+        },
+        "patch_information": {
+          "first_period": 4.615384615384616,
+          "last_period": 32.15130023640662,
+          "improvement": 27.535915621022003
+        }
+      },
+      "total_cves_analyzed": 13588,
+      "analysis_days": 595
     },
     {
       "cna_name": "ibm",
@@ -281,7 +281,7 @@
       "analysis_days": 71
     }
   ],
-  "generated_at": "2026-12-20T08:47:44.711997",
+  "generated_at": "2026-12-21T09:40:42.124434",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
