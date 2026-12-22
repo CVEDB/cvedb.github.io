@@ -2,23 +2,15 @@
   {
     "field": "affected.versions",
     "percent": 100.0,
-    "unique_cnas": 401,
+    "unique_cnas": 403,
     "importance": "Medium",
     "description": "Version information",
     "cna_scorecard_category": null
   },
   {
-    "field": "containers.adp",
-    "percent": 100.0,
-    "unique_cnas": 401,
-    "importance": "Low",
-    "description": "Authorized Data Publisher container",
-    "cna_scorecard_category": null
-  },
-  {
     "field": "containers.cna.affected",
     "percent": 100.0,
-    "unique_cnas": 401,
+    "unique_cnas": 403,
     "importance": "High",
     "description": "Affected products and versions",
     "cna_scorecard_category": "foundationalCompleteness"
@@ -26,7 +18,7 @@
   {
     "field": "containers.cna.descriptions",
     "percent": 100.0,
-    "unique_cnas": 401,
+    "unique_cnas": 403,
     "importance": "High",
     "description": "Vulnerability descriptions",
     "cna_scorecard_category": "foundationalCompleteness"
@@ -34,7 +26,7 @@
   {
     "field": "containers.cna.references",
     "percent": 100.0,
-    "unique_cnas": 401,
+    "unique_cnas": 403,
     "importance": "High",
     "description": "Patch Info URLs and documentation",
     "cna_scorecard_category": "foundationalCompleteness"
@@ -42,7 +34,7 @@
   {
     "field": "descriptions.english",
     "percent": 100.0,
-    "unique_cnas": 401,
+    "unique_cnas": 403,
     "importance": "Medium",
     "description": "At least one English description",
     "cna_scorecard_category": null
@@ -50,7 +42,7 @@
   {
     "field": "affected.product",
     "percent": 99.8,
-    "unique_cnas": 400,
+    "unique_cnas": 402,
     "importance": "Medium",
     "description": "Product information in affected products",
     "cna_scorecard_category": null
@@ -58,15 +50,23 @@
   {
     "field": "affected.vendor",
     "percent": 99.8,
-    "unique_cnas": 400,
+    "unique_cnas": 402,
     "importance": "Medium",
     "description": "Vendor information in affected products",
     "cna_scorecard_category": null
   },
   {
+    "field": "containers.adp",
+    "percent": 99.8,
+    "unique_cnas": 402,
+    "importance": "Low",
+    "description": "Authorized Data Publisher container",
+    "cna_scorecard_category": null
+  },
+  {
     "field": "containers.cna.problemTypes",
     "percent": 98.5,
-    "unique_cnas": 395,
+    "unique_cnas": 397,
     "importance": "High",
     "description": "Problem type information (CWE, etc.)",
     "cna_scorecard_category": null
@@ -74,15 +74,15 @@
   {
     "field": "problemTypes.cwe",
     "percent": 97.3,
-    "unique_cnas": 390,
+    "unique_cnas": 392,
     "importance": "High",
     "description": "Common Weakness Enumeration identifiers",
     "cna_scorecard_category": "rootCauseAnalysis"
   },
   {
     "field": "affected.defaultStatus",
-    "percent": 96.5,
-    "unique_cnas": 387,
+    "percent": 96.3,
+    "unique_cnas": 388,
     "importance": "Medium",
     "description": "Default status for affected products",
     "cna_scorecard_category": null
@@ -90,7 +90,7 @@
   {
     "field": "containers.cna.metrics",
     "percent": 95.0,
-    "unique_cnas": 381,
+    "unique_cnas": 383,
     "importance": "High",
     "description": "Impact metrics (CVSS scores)",
     "cna_scorecard_category": null
@@ -98,46 +98,46 @@
   {
     "field": "metrics.other",
     "percent": 89.8,
-    "unique_cnas": 360,
+    "unique_cnas": 362,
     "importance": "Medium",
     "description": "Other metric formats",
     "cna_scorecard_category": null
   },
   {
     "field": "metrics.scenarios",
-    "percent": 87.0,
-    "unique_cnas": 349,
+    "percent": 87.1,
+    "unique_cnas": 351,
     "importance": "Medium",
     "description": "Metric scenarios",
     "cna_scorecard_category": null
   },
   {
     "field": "containers.cna.source",
-    "percent": 86.0,
-    "unique_cnas": 345,
+    "percent": 85.9,
+    "unique_cnas": 346,
     "importance": "Medium",
     "description": "Source information",
     "cna_scorecard_category": null
   },
   {
     "field": "containers.cna.title",
-    "percent": 82.8,
-    "unique_cnas": 332,
+    "percent": 82.6,
+    "unique_cnas": 333,
     "importance": "Medium",
     "description": "Brief title or headline",
     "cna_scorecard_category": null
   },
   {
     "field": "containers.cna.credits",
-    "percent": 73.6,
-    "unique_cnas": 295,
+    "percent": 73.7,
+    "unique_cnas": 297,
     "importance": "Medium",
     "description": "Credit information",
     "cna_scorecard_category": null
   },
   {
     "field": "metrics.cvssV4_0",
-    "percent": 66.3,
+    "percent": 66.0,
     "unique_cnas": 266,
     "importance": "High",
     "description": "CVSS v4.0 metrics",
@@ -145,7 +145,7 @@
   },
   {
     "field": "containers.cna.impacts",
-    "percent": 58.9,
+    "percent": 58.6,
     "unique_cnas": 236,
     "importance": "Medium",
     "description": "Impact descriptions",
@@ -153,8 +153,8 @@
   },
   {
     "field": "metrics.cvssV3_1",
-    "percent": 56.4,
-    "unique_cnas": 226,
+    "percent": 56.6,
+    "unique_cnas": 228,
     "importance": "High",
     "description": "CVSS v3.1 metrics",
     "cna_scorecard_category": "severityAndImpactContext"
@@ -162,14 +162,14 @@
   {
     "field": "references.advisory",
     "percent": 55.1,
-    "unique_cnas": 221,
+    "unique_cnas": 222,
     "importance": "Medium",
     "description": "Advisory references",
     "cna_scorecard_category": null
   },
   {
     "field": "containers.cna.datePublic",
-    "percent": 52.1,
+    "percent": 51.9,
     "unique_cnas": 209,
     "importance": "Low",
     "description": "Date the vulnerability was disclosed publicly",
@@ -178,14 +178,14 @@
   {
     "field": "containers.cna.solutions",
     "percent": 41.9,
-    "unique_cnas": 168,
+    "unique_cnas": 169,
     "importance": "Medium",
     "description": "Solutions and remediations",
     "cna_scorecard_category": null
   },
   {
     "field": "affected.modules",
-    "percent": 28.4,
+    "percent": 28.3,
     "unique_cnas": 114,
     "importance": "Medium",
     "description": "Affected modules or components",
@@ -193,7 +193,7 @@
   },
   {
     "field": "references.patch",
-    "percent": 26.4,
+    "percent": 26.3,
     "unique_cnas": 106,
     "importance": "High",
     "description": "Patch references",
@@ -201,7 +201,7 @@
   },
   {
     "field": "affected.repo",
-    "percent": 26.2,
+    "percent": 26.1,
     "unique_cnas": 105,
     "importance": "Medium",
     "description": "Source code repository URL",
@@ -209,7 +209,7 @@
   },
   {
     "field": "containers.cna.workarounds",
-    "percent": 25.9,
+    "percent": 25.8,
     "unique_cnas": 104,
     "importance": "Medium",
     "description": "Workaround information",
@@ -217,7 +217,7 @@
   },
   {
     "field": "affected.programFiles",
-    "percent": 13.0,
+    "percent": 12.9,
     "unique_cnas": 52,
     "importance": "Medium",
     "description": "Affected program files",
@@ -225,7 +225,7 @@
   },
   {
     "field": "containers.cna.tags",
-    "percent": 12.5,
+    "percent": 12.4,
     "unique_cnas": 50,
     "importance": "Low",
     "description": "CNA-provided tags",
@@ -233,7 +233,7 @@
   },
   {
     "field": "containers.cna.timeline",
-    "percent": 12.0,
+    "percent": 11.9,
     "unique_cnas": 48,
     "importance": "Medium",
     "description": "Vulnerability timeline",
@@ -249,16 +249,16 @@
   },
   {
     "field": "affected.programRoutines",
-    "percent": 8.2,
-    "unique_cnas": 33,
+    "percent": 8.4,
+    "unique_cnas": 34,
     "importance": "Medium",
     "description": "Affected functions or methods",
     "cna_scorecard_category": null
   },
   {
     "field": "affected.cpes",
-    "percent": 6.0,
-    "unique_cnas": 24,
+    "percent": 6.2,
+    "unique_cnas": 25,
     "importance": "High",
     "description": "Common Platform Enumeration identifiers",
     "cna_scorecard_category": "softwareIdentification"
