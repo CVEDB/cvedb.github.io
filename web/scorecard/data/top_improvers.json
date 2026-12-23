@@ -113,34 +113,6 @@
       "analysis_days": 12
     },
     {
-      "cna_name": "VulDB",
-      "total_improvement": 123.92712550607288,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 4.615384615384616,
-          "last_period": 100.0,
-          "improvement": 95.38461538461539
-        },
-        "patch_information": {
-          "first_period": 4.615384615384616,
-          "last_period": 33.15789473684211,
-          "improvement": 28.542510121457493
-        }
-      },
-      "total_cves_analyzed": 13640,
-      "analysis_days": 596
-    },
-    {
       "cna_name": "Fluid Attacks",
       "total_improvement": 123.33333333333334,
       "category_improvements": {
@@ -167,6 +139,34 @@
       },
       "total_cves_analyzed": 128,
       "analysis_days": 77
+    },
+    {
+      "cna_name": "VulDB",
+      "total_improvement": 121.94130059466718,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 4.615384615384616,
+          "last_period": 100.0,
+          "improvement": 95.38461538461539
+        },
+        "patch_information": {
+          "first_period": 4.615384615384616,
+          "last_period": 31.17206982543641,
+          "improvement": 26.556685210051793
+        }
+      },
+      "total_cves_analyzed": 13723,
+      "analysis_days": 597
     },
     {
       "cna_name": "ibm",
@@ -225,6 +225,34 @@
       "analysis_days": 98
     },
     {
+      "cna_name": "mitre",
+      "total_improvement": 113.38709677419358,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 70.96774193548386,
+          "last_period": 96.66666666666667,
+          "improvement": 25.698924731182814
+        },
+        "severity_and_impact": {
+          "first_period": 41.93548387096774,
+          "last_period": 96.66666666666667,
+          "improvement": 54.731182795698935
+        },
+        "software_identification": {
+          "first_period": 38.70967741935484,
+          "last_period": 45.0,
+          "improvement": 6.29032258064516
+        },
+        "patch_information": {
+          "first_period": 0.0,
+          "last_period": 26.666666666666668,
+          "improvement": 26.666666666666668
+        }
+      },
+      "total_cves_analyzed": 7537,
+      "analysis_days": 556
+    },
+    {
       "cna_name": "CIRCL",
       "total_improvement": 108.00000000000001,
       "category_improvements": {
@@ -251,37 +279,9 @@
       },
       "total_cves_analyzed": 409,
       "analysis_days": 73
-    },
-    {
-      "cna_name": "Sonatype",
-      "total_improvement": 107.73809523809524,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 97.61904761904762,
-          "improvement": -2.3809523809523796
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 25.0,
-          "last_period": 100.0,
-          "improvement": 75.0
-        },
-        "patch_information": {
-          "first_period": 62.5,
-          "last_period": 97.61904761904762,
-          "improvement": 35.11904761904762
-        }
-      },
-      "total_cves_analyzed": 65,
-      "analysis_days": 22
     }
   ],
-  "generated_at": "2026-12-22T09:35:46.118712",
+  "generated_at": "2026-12-23T09:06:34.870926",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
