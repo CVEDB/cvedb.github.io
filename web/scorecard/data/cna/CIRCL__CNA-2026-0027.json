@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "CIRCL",
-    "total_cves": 375,
-    "total_cves_scored": 375,
+    "total_cves": 376,
+    "total_cves_scored": 376,
     "organizationName": "Computer Incident Response Center Luxembourg (CIRCL)",
     "scope": "Vulnerability assignment related to vulnerability coordination in Luxembourg, which may include reports on software, products, hardware, or services submitted to CIRCL in its role as the national authority for vulnerability coordination in Luxembourg and within the CSIRTs network.",
     "advisories": [
@@ -34,24 +34,24 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 17,
-  "active_cna_count": 393,
+  "active_cna_count": 392,
   "percentile": 95.9,
   "cna_scoring": [
     {
-      "total_cves": 375,
-      "total_cves_scored": 375,
-      "recent_cves_count": 375,
-      "overall_average_score": 94.99,
+      "total_cves": 376,
+      "total_cves_scored": 376,
+      "recent_cves_count": 376,
+      "overall_average_score": 95.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
-      "average_software_identification": 5.44,
+      "average_software_identification": 5.45,
       "average_severity_context": 15.0,
       "average_patchinfo": 9.55,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
-      "percent_software_identification": 54.4,
+      "percent_software_identification": 54.52,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 95.47,
+      "percent_patchinfo": 95.48,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -4220,6 +4220,19 @@
     },
     {
       "cveId": "CVE-2026-159278",
+      "assigningCna": "CIRCL",
+      "datePublished": "2026-12-24",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-159327",
       "assigningCna": "CIRCL",
       "datePublished": "2026-12-24",
       "totalCveScore": 100,
