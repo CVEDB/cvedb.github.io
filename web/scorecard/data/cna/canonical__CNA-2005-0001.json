@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "canonical",
-    "total_cves": 126,
-    "total_cves_scored": 126,
+    "total_cves": 122,
+    "total_cves_scored": 122,
     "organizationName": "Canonical Ltd.",
     "scope": "All Canonical issues (including Ubuntu Linux) only.",
     "advisories": [
@@ -34,25 +34,25 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 116,
-  "active_cna_count": 393,
-  "percentile": 70.7,
+  "rank": 119,
+  "active_cna_count": 392,
+  "percentile": 69.9,
   "cna_scoring": [
     {
-      "total_cves": 126,
-      "total_cves_scored": 126,
-      "recent_cves_count": 126,
-      "overall_average_score": 81.87,
+      "total_cves": 122,
+      "total_cves_scored": 122,
+      "recent_cves_count": 122,
+      "overall_average_score": 81.6,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.88,
       "average_software_identification": 0.16,
       "average_severity_context": 15.0,
-      "average_patchinfo": 1.83,
+      "average_patchinfo": 1.56,
       "percent_foundational_completeness": 100.0,
-      "percent_root_cause_analysis": 99.21,
-      "percent_software_identification": 1.59,
+      "percent_root_cause_analysis": 99.18,
+      "percent_software_identification": 1.64,
       "percent_severity_and_impact": 100.0,
-      "percent_patchinfo": 18.25,
+      "percent_patchinfo": 15.57,
       "trend_direction": "steady",
       "trend_description": "No significant change",
       "monthly_trends": []
@@ -151,6 +151,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-11386",
+      "assigningCna": "canonical",
+      "datePublished": "2026-07-16",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-85185",
       "assigningCna": "canonical",
       "datePublished": "2026-09-28",
@@ -239,19 +252,6 @@
         "severityAndImpactContext": 15,
         "softwareIdentification": 0,
         "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-11386",
-      "assigningCna": "canonical",
-      "datePublished": "2026-07-16",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
       }
     },
     {
@@ -1243,32 +1243,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-9639",
-      "assigningCna": "canonical",
-      "datePublished": "2026-06-26",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-9640",
-      "assigningCna": "canonical",
-      "datePublished": "2026-06-26",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
       "cveId": "CVE-2026-66898",
       "assigningCna": "canonical",
       "datePublished": "2026-08-12",
@@ -1460,32 +1434,6 @@
         "rootCauseAnalysis": 15,
         "severityAndImpactContext": 15,
         "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-28385",
-      "assigningCna": "canonical",
-      "datePublished": "2026-06-26",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-12411",
-      "assigningCna": "canonical",
-      "datePublished": "2026-06-26",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
         "patchinfo": 10
       }
     },
