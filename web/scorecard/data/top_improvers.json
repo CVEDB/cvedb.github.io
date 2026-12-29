@@ -85,6 +85,34 @@
       "analysis_days": 64
     },
     {
+      "cna_name": "mitre",
+      "total_improvement": 125.3101736972705,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 70.96774193548386,
+          "last_period": 95.05494505494507,
+          "improvement": 24.087203119461208
+        },
+        "severity_and_impact": {
+          "first_period": 41.93548387096774,
+          "last_period": 97.25274725274726,
+          "improvement": 55.31726338177952
+        },
+        "software_identification": {
+          "first_period": 38.70967741935484,
+          "last_period": 62.08791208791209,
+          "improvement": 23.378234668557248
+        },
+        "patch_information": {
+          "first_period": 0.0,
+          "last_period": 22.52747252747253,
+          "improvement": 22.52747252747253
+        }
+      },
+      "total_cves_analyzed": 7715,
+      "analysis_days": 562
+    },
+    {
       "cna_name": "VulDB",
       "total_improvement": 125.26198439241918,
       "category_improvements": {
@@ -167,34 +195,6 @@
       },
       "total_cves_analyzed": 129,
       "analysis_days": 78
-    },
-    {
-      "cna_name": "mitre",
-      "total_improvement": 115.56266929327752,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 70.96774193548386,
-          "last_period": 95.41984732824427,
-          "improvement": 24.452105392760416
-        },
-        "severity_and_impact": {
-          "first_period": 41.93548387096774,
-          "last_period": 96.18320610687022,
-          "improvement": 54.24772223590248
-        },
-        "software_identification": {
-          "first_period": 38.70967741935484,
-          "last_period": 45.80152671755725,
-          "improvement": 7.091849298202412
-        },
-        "patch_information": {
-          "first_period": 0.0,
-          "last_period": 29.770992366412212,
-          "improvement": 29.770992366412212
-        }
-      },
-      "total_cves_analyzed": 7658,
-      "analysis_days": 561
     },
     {
       "cna_name": "ibm",
@@ -281,7 +281,7 @@
       "analysis_days": 148
     }
   ],
-  "generated_at": "2026-12-28T10:23:36.718804",
+  "generated_at": "2026-12-29T10:04:01.319746",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
