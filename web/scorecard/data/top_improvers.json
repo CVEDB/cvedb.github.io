@@ -113,6 +113,34 @@
       "analysis_days": 76
     },
     {
+      "cna_name": "VulDB",
+      "total_improvement": 100.2705404928542,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 99.71181556195965,
+          "improvement": -0.28818443804034644
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 24.489795918367346,
+          "last_period": 100.0,
+          "improvement": 75.51020408163265
+        },
+        "patch_information": {
+          "first_period": 2.0408163265306123,
+          "last_period": 27.089337175792505,
+          "improvement": 25.04852084926189
+        }
+      },
+      "total_cves_analyzed": 8254,
+      "analysis_days": 303
+    },
+    {
       "cna_name": "AMZN",
       "total_improvement": 99.99999999999999,
       "category_improvements": {
@@ -139,34 +167,6 @@
       },
       "total_cves_analyzed": 286,
       "analysis_days": 123
-    },
-    {
-      "cna_name": "VulDB",
-      "total_improvement": 99.8999054662737,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 99.72752043596729,
-          "improvement": -0.27247956403270734
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 24.489795918367346,
-          "last_period": 100.0,
-          "improvement": 75.51020408163265
-        },
-        "patch_information": {
-          "first_period": 2.0408163265306123,
-          "last_period": 26.70299727520436,
-          "improvement": 24.662180948673747
-        }
-      },
-      "total_cves_analyzed": 8223,
-      "analysis_days": 301
     },
     {
       "cna_name": "CERTVDE",
@@ -281,7 +281,7 @@
       "analysis_days": 107
     }
   ],
-  "generated_at": "2027-01-01T10:15:06.141189",
+  "generated_at": "2027-01-02T09:38:32.924867",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10

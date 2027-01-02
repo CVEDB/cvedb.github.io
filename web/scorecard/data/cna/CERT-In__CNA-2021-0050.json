@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "CERT-In",
-    "total_cves": 39,
-    "total_cves_scored": 39,
+    "total_cves": 42,
+    "total_cves_scored": 42,
     "organizationName": "Indian Computer Emergency Response Team (CERT-In)",
     "scope": "Vulnerability coordination for vulnerabilities in all products reported to CERT-In in accordance with our vulnerability coordination role as a CERT. Vulnerability assignments for vulnerabilities impacting all products designed, developed, and manufactured in India.",
     "advisories": [
@@ -33,23 +33,23 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 70,
+  "rank": 69,
   "active_cna_count": 391,
-  "percentile": 82.4,
+  "percentile": 82.6,
   "cna_scoring": [
     {
-      "total_cves": 39,
-      "total_cves_scored": 39,
-      "recent_cves_count": 39,
-      "overall_average_score": 89.23,
+      "total_cves": 42,
+      "total_cves_scored": 42,
+      "recent_cves_count": 42,
+      "overall_average_score": 89.29,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
-      "average_software_identification": 9.23,
+      "average_software_identification": 9.29,
       "average_severity_context": 15.0,
       "average_patchinfo": 0.0,
       "percent_foundational_completeness": 100.0,
       "percent_root_cause_analysis": 100.0,
-      "percent_software_identification": 92.31,
+      "percent_software_identification": 92.86,
       "percent_severity_and_impact": 100.0,
       "percent_patchinfo": 0.0,
       "trend_direction": "steady",
@@ -58,6 +58,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-114358",
+      "assigningCna": "CERT-In",
+      "datePublished": "2026-10-29",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-162418",
       "assigningCna": "CERT-In",
@@ -75,19 +88,6 @@
       "cveId": "CVE-2026-125659",
       "assigningCna": "CERT-In",
       "datePublished": "2026-11-13",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-114358",
-      "assigningCna": "CERT-In",
-      "datePublished": "2026-10-29",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -231,6 +231,45 @@
       "cveId": "CVE-2026-96515",
       "assigningCna": "CERT-In",
       "datePublished": "2026-09-24",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-148695",
+      "assigningCna": "CERT-In",
+      "datePublished": "2027-01-01",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-148694",
+      "assigningCna": "CERT-In",
+      "datePublished": "2027-01-01",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-148696",
+      "assigningCna": "CERT-In",
+      "datePublished": "2027-01-01",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
